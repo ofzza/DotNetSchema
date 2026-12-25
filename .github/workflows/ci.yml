@@ -60,7 +60,7 @@ jobs:
           node-version: 24
 
       - run: >-
-          npx --yes --package @ofzza/showroom@0.1.0-alpha.3 showroom check --showcases --quiet
+          npx --yes --package @ofzza/showroom@0.1.0-beta.3 showroom check --showcases --quiet
           ${{ github.event.pull_request.head.repo.fork && '--no-trust' || '--trust' }}
         if: matrix.os == 'ubuntu-latest'
 

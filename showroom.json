@@ -1,7 +1,9 @@
 {
   "stack": "dotnet",
-  "project": "src/DotNetSchema/DotNetSchema.csproj",
-  "ignore": [".workflow/*"],
+  "project": {
+    "path": "src/DotNetSchema/DotNetSchema.csproj",
+    "ignore": [".workflow/*"]
+  },
   "navigation": [
     { "path": "/" },
     {
