@@ -37,3 +37,4 @@ _Nothing._
 - 2026-11-18: stop: the `0.1.0-alpha.6` release commit and tag landed on `master` (the branch had been switched mid-session) instead of `develop`. Resolved at your choice ("Commit on master", "Please resume"): `develop` fast-forwarded to `master`; released as a GitHub prerelease.
 - 2026-12-25: stop: `npx --yes prettier@3 --check showroom.json` run (could have downloaded Prettier; nothing was downloaded). Reported; cleared ("Resume").
 - 2026-12-25: fast path: showroom bumped to `@ofzza/showroom` 0.1.0-beta.3: `showroom.json`'s `project` became an object (`path`), with `ignore` moved into it; `ci.yml` and `showroom.yml` pins bumped; `AGENTS.md` trigger row updated.
+- 2026-12-28: release `0.1.0-beta.1` cut on `develop` through `/ig-repo publish` (your choice of version; no packaged change since `0.1.0-alpha.6`, the package is identical bar the version), following `PUBLISH.md`'s order (your choice); pre-publish checks and consumer smoke test passed.
