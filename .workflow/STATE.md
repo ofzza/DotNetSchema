@@ -12,7 +12,7 @@ _None._
 
 ## Waiting on me
 
-- Rotate the nuget.org API key used to push `0.1.0-alpha.6` (it was pasted into the conversation and put on a logged command line).
+- Rotate the nuget.org API keys pasted into the conversation for `0.1.0-alpha.6` and `0.1.0-beta.1` (both put on a logged command line; the first one was refused as invalid on 2026-12-28).
 - Confirm the pre-Prettier copies in `./.workflow/.temp/showroom-format/` and `./.workflow/.temp/showroom-beta3/` can be deleted.
 
 - Confirm the `TODO.gitignore.md` note is resolved (`PLAN.md` › Known open issues).
@@ -38,3 +38,4 @@ _Nothing._
 - 2026-12-25: stop: `npx --yes prettier@3 --check showroom.json` run (could have downloaded Prettier; nothing was downloaded). Reported; cleared ("Resume").
 - 2026-12-25: fast path: showroom bumped to `@ofzza/showroom` 0.1.0-beta.3: `showroom.json`'s `project` became an object (`path`), with `ignore` moved into it; `ci.yml` and `showroom.yml` pins bumped; `AGENTS.md` trigger row updated.
 - 2026-12-28: release `0.1.0-beta.1` cut on `develop` through `/ig-repo publish` (your choice of version; no packaged change since `0.1.0-alpha.6`, the package is identical bar the version), following `PUBLISH.md`'s order (your choice); pre-publish checks and consumer smoke test passed.
+- 2026-12-28: release `0.1.0-beta.1` published to nuget.org from `master` (836b588, tag `v0.1.0-beta.1`); `develop`, the tag and `master` pushed; showroom deployed. `git push --follow-tags` skipped the lightweight tag, so it was pushed explicitly.
